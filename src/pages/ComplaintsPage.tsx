@@ -16,9 +16,11 @@ export default function ComplaintsPage() {
     e.preventDefault();
     setIsSubmitting(true);
     try {
-      await fetch('https://formspree.io/f/mjgagabc', {
+      await fetch('https://formspree.io/f/mjgagedo', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 
+          'Accept': 'application/json'
+        },
         body: JSON.stringify(formData),
       });
       setIsSuccess(true);
