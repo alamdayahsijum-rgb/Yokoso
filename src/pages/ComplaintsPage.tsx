@@ -16,7 +16,7 @@ export default function ComplaintsPage() {
     e.preventDefault();
     setIsSubmitting(true);
     try {
-      await fetch('/api/complaints', {
+      await fetch('https://formspree.io/f/mjgagabc', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
