@@ -1,0 +1,7 @@
+{
+  "name": "DesaDigital - Sistem Informasi Desa Modern",
+  "description": "Portal resmi Sistem Informasi Desa (SID) yang modern, transparan, dan melayani masyarakat secara digital.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
